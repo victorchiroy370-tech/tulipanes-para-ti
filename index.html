@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Para ti 🌷</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  height: 100vh;
+  background: radial-gradient(circle at top, #1e225a, #050510);
+  font-family: 'Segoe UI', sans-serif;
+  color: #ffd6e7;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+h1 {
+  margin-top: 40px;
+  font-size: 2.6rem;
+}
+
+p {
+  margin-bottom: 60px;
+  opacity: 0.9;
+}
+
+/* JARDÍN */
+.jardin {
+  display: flex;
+  gap: 80px;
+}
+
+/* TULIPÁN */
+.tulipan {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: viento 5s ease-in-out infinite;
+  transform-origin: bottom center;
+}
+
+/* FLOR */
+.flor {
+  position: relative;
+  width: 90px;
+  height: 80px;
+}
+
+.petalo {
+  position: absolute;
+  bottom: 0;
+  width: 42px;
+  height: 70px;
+  background: radial-gradient(circle at top, #ffd1e6, #ff5f9e);
+  border-radius: 60% 60% 40% 40%;
+}
+
+.petalo.izq {
+  left: 0;
+  transform: rotate(-12deg);
+}
+
+.petalo.der {
+  right: 0;
+  transform: rotate(12deg);
+}
+
+.petalo.centro {
+  left: 24px;
+  height: 78px;
+  background: radial-gradient(circle at top, #ffe3ef, #ff6fae);
+  z-index: 2;
+}
+
+/* TALLO */
+.tallo {
+  width: 10px;
+  height: 120px;
+  background: linear-gradient(to bottom, #3bdc85, #1e9c55);
+  border-radius: 20px;
+  margin-top: -8px;
+  transform: rotate(1deg);
+}
+
+/* HOJAS */
+.hoja {
+  position: absolute;
+  width: 90px;
+  height: 35px;
+  background: linear-gradient(to right, #5af0a5, #2ecc71);
+  border-radius: 100% 0 100% 0;
+  top: 140px;
+}
+
+.hoja.izq {
+  left: 25px;
+  transform: rotate(-25deg);
+}
+
+.hoja.der {
+  right: 25px;
+  transform: rotate(25deg) scaleX(-1);
+}
+
+/* ANIMACIÓN NATURAL */
+@keyframes viento {
+  0%, 100% { transform: rotate(0deg); }
+  50% { transform: rotate(2.5deg); }
+}
+</style>
+</head>
+
+<body>
+
+<h1>Para ti 🌷</h1>
+<p>Estos tulipanes florecen solo para ti</p>
+
+<div class="jardin">
+
+  <div class="tulipan">
+    <div class="flor">
+      <div class="petalo izq"></div>
+      <div class="petalo centro"></div>
+      <div class="petalo der"></div>
+    </div>
+    <div class="tallo"></div>
+    <div class="hoja izq"></div>
+    <div class="hoja der"></div>
+  </div>
+
+  <div class="tulipan">
+    <div class="flor">
+      <div class="petalo izq"></div>
+      <div class="petalo centro"></div>
+      <div class="petalo der"></div>
+    </div>
+    <div class="tallo"></div>
+    <div class="hoja izq"></div>
+    <div class="hoja der"></div>
+  </div>
+
+  <div class="tulipan">
+    <div class="flor">
+      <div class="petalo izq"></div>
+      <div class="petalo centro"></div>
+      <div class="petalo der"></div>
+    </div>
+    <div class="tallo"></div>
+    <div class="hoja izq"></div>
+    <div class="hoja der"></div>
+  </div>
+
+</div>
+
+</body>
+</html>
